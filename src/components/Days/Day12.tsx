@@ -1,5 +1,7 @@
 function Day12() {
-    return
+    return <>
+        <h1>Day1</h1>
+    </>
 }
 
 
